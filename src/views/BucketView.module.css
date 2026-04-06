@@ -1,0 +1,37 @@
+.view { padding: 1.5rem; max-width: 680px; margin: 0 auto; }
+
+.topBar { display: flex; align-items: center; gap: 12px; margin-bottom: 1.25rem; }
+.back { color: var(--text-secondary); display: flex; align-items: center; padding: 4px; }
+.back:hover { color: var(--text-primary); }
+.bucketMeta { display: flex; align-items: center; gap: 8px; flex: 1; }
+.emoji { font-size: 18px; }
+.title { font-family: var(--font-serif); font-size: 1.4rem; color: var(--text-primary); }
+.clearBtn { font-size: 11px; color: var(--text-muted); border-bottom: 1px solid var(--border); line-height: 1.2; }
+
+.stats { display: flex; gap: 8px; margin-bottom: 1.25rem; }
+.statPill { font-size: 12px; background: var(--cl); color: var(--c); padding: 4px 12px; border-radius: 20px; }
+
+.taskList { background: white; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; margin-bottom: 12px; }
+
+.taskRow { display: flex; align-items: center; gap: 10px; padding: 12px 14px; border-bottom: 1px solid var(--cream-dark); transition: background 0.1s; }
+.taskRow:last-child { border-bottom: none; }
+.taskRow:hover { background: var(--cream); }
+.taskDone .taskText { color: var(--text-muted); text-decoration: line-through; }
+
+.check { width: 18px; height: 18px; border-radius: 50%; border: 1.5px solid var(--c, var(--border)); flex-shrink: 0; display: flex; align-items: center; justify-content: center; transition: all 0.15s; background: transparent; }
+.taskDone .check { background: var(--c, var(--sage)); border-color: var(--c, var(--sage)); }
+.checkMark { font-size: 10px; color: white; }
+
+.taskText { font-size: 14px; color: var(--text-primary); flex: 1; line-height: 1.4; }
+.deleteBtn { color: var(--text-muted); display: flex; opacity: 0.6; }
+.deleteBtn:hover { opacity: 1; color: var(--blush); }
+
+.addRow { display: flex; align-items: center; gap: 8px; padding: 10px 14px; border-top: 1px solid var(--cream-dark); }
+.addRow input { flex: 1; font-size: 14px; }
+.addRow button { color: var(--text-secondary); display: flex; align-items: center; }
+.addBtn { display: flex; align-items: center; gap: 6px; padding: 10px 14px; font-size: 13px; color: var(--text-muted); width: 100%; border-top: 1px solid var(--cream-dark); }
+.addBtn:hover { color: var(--accent); }
+
+.doneSection { margin-top: 12px; }
+.doneSectionLabel { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.06em; margin-bottom: 8px; padding-left: 2px; }
+.doneSection .taskList { margin-bottom: 0; }

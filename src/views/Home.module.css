@@ -1,0 +1,60 @@
+.home { padding: 1.5rem; max-width: 680px; margin: 0 auto; }
+
+.header { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; }
+.greeting { font-family: var(--font-serif); font-size: 1.6rem; color: var(--text-primary); line-height: 1.2; }
+.date { font-size: 13px; color: var(--text-muted); margin-top: 4px; }
+.moodQuick { cursor: pointer; }
+.moodBadge { background: var(--sand-light); color: var(--accent); font-size: 12px; padding: 4px 10px; border-radius: 20px; }
+.moodPrompt { font-size: 12px; color: var(--text-muted); border-bottom: 1px dashed var(--border); }
+
+.progressRow { display: flex; justify-content: space-between; margin-bottom: 6px; }
+.progressLabel { font-size: 12px; color: var(--text-secondary); }
+.progressPct { font-size: 12px; color: var(--accent); font-weight: 500; }
+.progressTrack { height: 2px; background: var(--warm-gray); border-radius: 2px; margin-bottom: 1.75rem; overflow: hidden; }
+.progressFill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.4s ease; }
+
+.bucketsGrid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-bottom: 1.75rem; }
+
+.bucketCard {
+  background: var(--color-bg, white);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 14px;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+  background: white;
+}
+.bucketCard:hover { transform: translateY(-1px); box-shadow: 0 4px 12px rgba(44,42,38,0.08); }
+
+.bucketTop { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.bucketEmoji { font-size: 14px; }
+.bucketName { font-size: 12px; font-weight: 500; color: var(--text-secondary); flex: 1; text-transform: lowercase; }
+.bucketCount { font-size: 11px; color: var(--text-muted); }
+
+.bucketBar { height: 2px; background: var(--warm-gray); border-radius: 2px; margin-bottom: 10px; overflow: hidden; }
+.bucketFill { height: 100%; background: var(--bucket-color); border-radius: 2px; transition: width 0.3s; }
+
+.taskPreview { display: flex; align-items: flex-start; gap: 6px; padding: 3px 0; cursor: pointer; }
+.taskPreview span:last-child { font-size: 12px; color: var(--text-primary); line-height: 1.4; }
+.taskDone span:last-child { color: var(--text-muted); text-decoration: line-through; }
+.taskDot { width: 4px; height: 4px; border-radius: 50%; background: var(--bucket-color); flex-shrink: 0; margin-top: 5px; }
+.moreLabel { font-size: 11px; color: var(--text-muted); margin-top: 4px; }
+
+.habitsSection { margin-bottom: 1.75rem; }
+.sectionHeader { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.sectionTitle { font-size: 13px; font-weight: 500; color: var(--text-secondary); letter-spacing: 0.03em; text-transform: lowercase; }
+.resetBtn { font-size: 11px; color: var(--text-muted); border-bottom: 1px solid var(--border); line-height: 1; }
+
+.habitsGrid { background: white; border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; }
+.habitRow { display: flex; align-items: center; justify-content: space-between; padding: 10px 14px; border-bottom: 1px solid var(--cream-dark); }
+.habitRow:last-child { border-bottom: none; }
+.habitLabel { font-size: 13px; color: var(--text-primary); }
+.habitDays { display: flex; gap: 4px; }
+.dayDot { width: 24px; height: 24px; border-radius: 50%; border: 1px solid var(--border); font-size: 9px; color: var(--text-muted); display: flex; align-items: center; justify-content: center; transition: all 0.15s; text-transform: uppercase; }
+.dayDone { background: var(--sage-light); border-color: var(--sage); color: var(--sage); }
+.dayToday { border-color: var(--accent); color: var(--accent); }
+.dayToday.dayDone { background: var(--sage-light); border-color: var(--sage); color: var(--sage); }
+
+.reentryCard { background: var(--cream-dark); border-radius: var(--radius); padding: 16px 20px; display: flex; justify-content: space-between; align-items: center; }
+.reentryMsg { font-size: 13px; color: var(--text-secondary); font-style: italic; }
+.reentryBtn { font-size: 12px; color: var(--accent); border-bottom: 1px solid var(--accent); line-height: 1.2; }
